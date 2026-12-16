@@ -1,0 +1,43 @@
+
+# Java et Maven
+target/
+*.class
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Apache Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*.crc
+_SUCCESS
+
+# Datasets et exports regenerables
+data/*.csv
+output/cleaned_data/
+output/statistics/
+
+# Informations sensibles
+.env
+.env.*
+*.pem
+*.key
