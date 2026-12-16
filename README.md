@@ -296,10 +296,18 @@ n'est pas affilié à Netflix.
 - Possibilité de développer un tableau de bord interactif.
 - Possibilité d'ajouter des analyses prédictives.
 
-## Auteur
+## Auteurs — Équipe du projet
 
-Oussama
+Ce projet a été réalisé dans le cadre du module Big Data
+et Apache Spark.
 
-Projet académique - Big Data et Apache Spark.
+### Membres de l'équipe
 
-Année universitaire 2026-2027.
+- Oussama Lafouyri
+- Nada El Ayadi
+- Zakaria Ouahdani
+- Ziad Ouizid
+
+### Année universitaire
+
+2026-2027
