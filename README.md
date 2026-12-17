@@ -225,6 +225,44 @@ curl -fL "https://zenodo.org/records/13925131/files/netflix_titles.csv?download=
 -o data/netflix_titles.csv
 ```
 
+### Solution alternative de récupération du dataset
+
+En cas d'erreur HTTP 403 lors du téléchargement
+depuis Zenodo, accéder directement à la page suivante :
+
+https://zenodo.org/records/13925131
+
+Télécharger manuellement le fichier netflix_titles.csv
+si le site autorise le téléchargement, puis le placer
+dans le dossier data/ à la racine du projet.
+
+Il est également possible d'utiliser une copie locale
+du dataset original obtenue légalement.
+
+### Tests de reproductibilité
+
+Le projet a été cloné depuis GitHub dans un nouveau
+répertoire de test.
+
+Les vérifications suivantes ont été réalisées :
+
+- Installation des dépendances dans un nouvel environnement Python.
+- Compilation et exécution complète d'Apache Spark.
+- Régénération des huit fichiers statistiques CSV.
+- Comparaison des huit statistiques avec les résultats originaux.
+- Régénération et validation des huit images PNG.
+
+Résultats :
+
+- 8/8 statistiques identiques.
+- 8/8 images PNG valides.
+- Aucune différence statistique détectée.
+- BUILD SUCCESS.
+
+Les tests ont été réalisés sur macOS avec Java 17
+et Python 3.12, en utilisant une copie locale du dataset
+à la suite d'une erreur HTTP 403 sur Zenodo.
+
 ### Configuration Java sur macOS
 
 ```bash

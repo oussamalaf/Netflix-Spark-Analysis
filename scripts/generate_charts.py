@@ -409,7 +409,7 @@ def chart_yearly_additions():
     peak = data.loc[data["total"].idxmax()]
 
     ax.annotate(
-        f"Record : {int(peak['total'])}",
+        f"{int(peak['year_added'])} : {int(peak['total']):,} contenus".replace(",", " "),
         xy=(peak["year_added"], peak["total"]),
         xytext=(0, 20),
         textcoords="offset points",
