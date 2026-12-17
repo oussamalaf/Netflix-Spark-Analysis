@@ -334,6 +334,48 @@ n'est pas affilié à Netflix.
 - Possibilité de développer un tableau de bord interactif.
 - Possibilité d'ajouter des analyses prédictives.
 
+## Dashboard web interactif
+
+Le projet intègre une interface web développée avec
+Streamlit et Plotly, exploitant les données nettoyées
+par Apache Spark.
+
+### Fonctionnalités
+
+- Indicateurs dynamiques du catalogue.
+- 8 graphiques interactifs.
+- Filtres par type, pays, genre et année de sortie.
+- Recherche de films et de séries par titre.
+- Export du catalogue filtré au format CSV.
+- Interface sombre adaptée à la visualisation des données.
+
+### Lancement du dashboard
+
+Depuis la racine du projet, après avoir exécuté
+le traitement Apache Spark et généré les données nettoyées :
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run dashboard/app.py
+```
+
+Accéder ensuite à :
+
+http://localhost:8501
+
+### Technologies
+
+- Apache Spark : traitement des données.
+- Java et Maven : pipeline d'analyse.
+- Pandas : filtrage et agrégation des données préparées.
+- Streamlit : interface web.
+- Plotly : visualisations interactives.
+
+Les résultats reposent sur un jeu de données historique
+et ne représentent pas le catalogue Netflix en temps réel.
+
 ## Auteurs — Équipe du projet
 
 Ce projet a été réalisé dans le cadre du module Big Data
